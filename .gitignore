@@ -1,0 +1,68 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Node.js (si lo usas en el futuro)
+node_modules/
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Composer (si lo usas para PHP)
+vendor/
+composer.lock
+
+# Archivos temporales de PHP
+*.php.bak
+.php_cs.cache
+
+# Logs
+*.log
+
+# Archivos de base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Directorios de caché
+.cache/
+tmp/
+temp/
+
+# Directorios de compilación (si usas compiladores)
+dist/
+build/
+
+# Archivos de configuración local (credenciales)
+config.local.php
+.env.production
+
+# Archivos de edición y respaldo
+*.bak
+*.backup
+*.swp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+.vscode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

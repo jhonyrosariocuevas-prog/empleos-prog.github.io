@@ -1,0 +1,121 @@
+{
+  "menu": [
+    {
+      "name": "Categorías de Empleo",
+      "submenu": [
+        {
+          "name": "Tecnología e Informática",
+          "description": "Trabajos en programación, soporte técnico, desarrollo web y más."
+        },
+        {
+          "name": "Administración y Oficina",
+          "description": "Puestos administrativos, secretariado, contabilidad y gestión."
+        },
+        {
+          "name": "Ventas y Comercio",
+          "description": "Oportunidades en ventas, atención al cliente y marketing."
+        },
+        {
+          "name": "Salud y Medicina",
+          "description": "Empleos en medicina, enfermería, farmacia y salud."
+        }
+      ]
+    },
+    {
+      "name": "Modalidades de Trabajo",
+      "submenu": [
+        {
+          "name": "Presencial",
+          "description": "Ambientes corporativos con equipos de trabajo presenciales."
+        },
+        {
+          "name": "Trabajo Remoto",
+          "description": "Empleos desde casa o trabajo híbrido para mayor flexibilidad."
+        },
+        {
+          "name": "Freelance",
+          "description": "Proyectos independientes y trabajos por encargo."
+        },
+        {
+          "name": "Tiempo Parcial",
+          "description": "Empleos con horario flexible a tiempo parcial."
+        }
+      ]
+    },
+    {
+      "name": "Experiencia",
+      "submenu": [
+        {
+          "name": "Junior (0-2 años)",
+          "description": "Posiciones ideales para principiantes y recién graduados."
+        },
+        {
+          "name": "Mid-Level (2-5 años)",
+          "description": "Empleos para profesionales con experiencia media."
+        },
+        {
+          "name": "Senior (5+ años)",
+          "description": "Posiciones de liderazgo y expertos en su área."
+        }
+      ]
+    }
+  ],
+  "empleos": [
+    {
+      "id": 1,
+      "categoria": "Tecnología e Informática",
+      "descripcion": "Programadores, desarrolladores web, especialistas en ciberseguridad y más",
+      "cantidad": 482,
+      "icon": "💻"
+    },
+    {
+      "id": 2,
+      "categoria": "Administración y Oficina",
+      "descripcion": "Secretarias, contadores, asistentes administrativos, recursos humanos",
+      "cantidad": 356,
+      "icon": "📋"
+    },
+    {
+      "id": 3,
+      "categoria": "Ventas y Comercio",
+      "descripcion": "Ejecutivos de ventas, community managers, agentes de marketing",
+      "cantidad": 294,
+      "icon": "🎯"
+    },
+    {
+      "id": 4,
+      "categoria": "Salud y Medicina",
+      "descripcion": "Médicos, enfermeros, técnicos de laboratorio, nutricionistas",
+      "cantidad": 187,
+      "icon": "⚕️"
+    },
+    {
+      "id": 5,
+      "categoria": "Educación",
+      "descripcion": "Maestros, profesores universitarios, tutores, capacitadores",
+      "cantidad": 142,
+      "icon": "🎓"
+    },
+    {
+      "id": 6,
+      "categoria": "Construcción y Obras",
+      "descripcion": "Arquitectos, ingenieros, albañiles, operarios especializados",
+      "cantidad": 268,
+      "icon": "🏗️"
+    },
+    {
+      "id": 7,
+      "categoria": "Servicio al Cliente",
+      "descripcion": "Atención telefónica, soporte técnico, asesoramiento comercial",
+      "cantidad": 320,
+      "icon": "📞"
+    },
+    {
+      "id": 8,
+      "categoria": "Logística y Transporte",
+      "descripcion": "Conductores, logísticos, coordinadores de almacén, repartidores",
+      "cantidad": 215,
+      "icon": "🚚"
+    }
+  ]
+}
